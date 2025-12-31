@@ -1,32 +1,26 @@
-Privacy Policy for MammoQuiz
-Last Updated: December 2025
+# Privacy Policy for MammoQuiz
+**Last Updated: December 2025**
 
-MammoQuiz (the "App") is a General Knowledge quiz game. This policy explains how we handle information.
+MammoQuiz (the "App") is a General Knowledge quiz game. This policy explains how we handle information and our use of third-party advertising services.
 
-1. No Personal Data Collection
-We do not collect personal information such as your name, email address, phone number, or location.
+### 1. Data Collection and Usage
+While the App itself does not require a login or collect personal names and emails directly, it uses third-party SDKs that automatically collect certain information:
+* **AdMob:** To show ads and analyze performance, AdMob collects the **Android Advertising ID (AD_ID)**, **approximate location** (via IP address), and **app interactions** (clicks and views).
+* **Diagnostics:** We may collect crash logs and performance data to improve the app.
 
-No Login: You can play the full game without creating an account.
+### 2. Third-Party Links
+The app contains links to third-party services. We encourage you to review their privacy policies:
+* [Google Play Services](https://www.google.com/policies/privacy/)
+* [AdMob](https://support.google.com/admob/answer/6128543?hl=en)
 
-Offline Friendly: Your game progress is stored only on your device.
+### 3. Notifications
+The App asks for permission to send notifications to remind you to play or announce new levels. You can disable these at any time in your phone settings.
 
-2. Notifications
-The App asks for permission to send notifications.
+### 4. Data Sharing and Security
+We do not sell your data. All data collected by third-party SDKs is encrypted in transit using the TLS protocol. 
 
-Purpose: We use notifications only to remind you to play, announce new levels, or share game updates.
+### 5. Children's Privacy
+MammoQuiz is intended for a general audience aged 13 and over. We do not knowingly collect personal information from children under 13.
 
-Control: You can turn these notifications off at any time in your phone settings. We do not use notifications to collect personal data.
-
-3. Data Sharing
-We do not sell, trade, or share any information with third parties. Since we do not collect personal data, there is nothing to share.
-
-4. Security
-We value your trust. Since no personal data is collected or stored on our servers, your privacy is fully protected.
-
-5. Children's Privacy
-Our App is safe for everyone. We do not collect any data from children or adults.
-
-6. Contact Us
-If you have any questions, please contact us at:
-
-chamithmathukorala@gmail.com
+### 6. Contact Us
+For any questions regarding this policy, contact us at: **chamithmathukorala@gmail.com**
